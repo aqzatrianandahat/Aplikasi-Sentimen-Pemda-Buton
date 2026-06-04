@@ -1,0 +1,6 @@
+{
+  "name": "Sentimen Buton",
+  "description": "Dashboard sentimen portal berita Buton",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
